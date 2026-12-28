@@ -261,22 +261,20 @@ Counts below are re-counted mechanically on `2026-12-21` with the same rules as 
 This section is refreshed automatically once a week (Sunday night) from my workline reports and deliveries—like a live engineering journal of the console running real projects.
 
 <!-- DAILY_LOG:START -->
-<!-- Generated automatically on 2026-12-21 19:30 +08:00 · sanitized from local workline ledger -->
+<!-- Generated automatically on 2026-12-28 08:30 +08:00 · sanitized from local workline ledger -->
 
-**Telemetry as of `2026-12-21`:** Day **72** console / Day **125** workflow · **1,629** shifts closed · **41** worklines · **535** deploy tickets · **984** stored judgments · **1,538** OSS offline tests
+**Telemetry as of `2026-12-28`:** Day **79** console / Day **132** workflow · **1,853** shifts closed · **42** worklines · **673** deploy tickets · **1009** stored judgments · **1,538** OSS offline tests
 
-### `2026-12-21` (35 update(s) · 23 shifts · 12 deploy(s) · 11 review(s))
-- **`Runtime & Reliability`** — Added an `ask_architect` channel: a blocked shift now asks the duty architect agent instead of pinging the owner, and deliverable reports wake the architect in the same turn. Codex / Gemini shifts cannot call it yet (their guard files are locked) - logged as a known gap.
+### `2026-12-27` (21 update(s) · 18 shifts · 6 deploy(s) · 6 review(s))
 - **`Runtime & Reliability`** — Engine restart is now routine: back up in ~12 s with running shifts re-attached, then a liveness probe and a waker-version check both pass.
-- **`Competition Research & Strategy`** — Contest research: pulled the full rule text of three Taiwan AI / smart-city competitions, wrote a 2027 prep plan for each, and wired them into automatic expiry reminders.
+
+### `2026-12-25` (1 update(s) · 42 shifts · 28 deploy(s) · 35 review(s))
 - **`Open Source`** — Shipped console upgrades through content-locked deploy tickets: a ticket binds its source commit and is rejected if HEAD moved or a listed file is dirty.
-- **`Workbench UI`** — Cleared 8 red tests in the full suite and shipped the fix through a Face ID upgrade ticket.
-- **`Workbench UI`** — Real trial of the Context Mode plugin (2.2.23): hard guards coexisted 10/10, but peak context -5.6% came with +29% cost and 27 -> 61 turns. Verdict: not adopted; reasons and rollback kept on file.
 
-### `2026-12-20` (4 update(s) · 42 shifts · 25 deploy(s) · 23 review(s))
-- Active tracks: Agent Ops Console · Open Source (2), Agent Ops Console · Workbench UI (2)
+### `2026-12-23` (3 update(s) · 34 shifts · 24 deploy(s) · 18 review(s))
+- Active tracks: Agent Ops Console · Open Source (3)
 
-### `2026-12-16` (11 update(s) · 41 shifts · 22 deploy(s) · 5 review(s))
+### `2026-12-22` (18 update(s) · 50 shifts · 46 deploy(s) · 20 review(s))
 - **`Live Transit App`** — Deployed a `bus.cityatlas.tw` update via a mobile Face ID deploy ticket.
 
 > *Auto-generated weekly from local workline logs via `daily_profile_log.py` — focused on what broke, what was measured, and what shipped (filtered through a fail-closed privacy & secret gate before publish).*
